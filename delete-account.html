@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hesabınızı Silme — Islamic Trivia</title>
+<style>
+  :root {
+    --bg: #FBF6EC; --surface: #FFFFFF; --ink: #14342A; --body: #3A4A43;
+    --muted: #6B7C74; --border: #E4DECF; --green: #1FB573; --gold: #C99A2E;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E2A22; --surface: #14342A; --ink: #FBF6EC; --body: #D6DED9;
+      --muted: #9BAAA3; --border: #27483C; --green: #35D08F; --gold: #FFB020;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--body);
+    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    padding: 32px 20px 72px;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { border-bottom: 3px solid var(--gold); padding-bottom: 20px; margin-bottom: 32px; }
+  .brand { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  h1 { font-size: 34px; line-height: 1.15; color: var(--ink); margin: 10px 0 0; letter-spacing: -.5px; }
+  h2 { font-size: 21px; color: var(--ink); margin: 40px 0 12px; letter-spacing: -.2px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px 24px; margin: 20px 0;
+  }
+  ol, ul { padding-left: 22px; }
+  li { margin: 7px 0; }
+  strong { color: var(--ink); }
+  a { color: var(--green); }
+  .warn {
+    border-left: 4px solid var(--gold); padding: 12px 16px;
+    background: color-mix(in srgb, var(--gold) 10%, transparent);
+    border-radius: 0 10px 10px 0; margin: 18px 0;
+  }
+  footer {
+    margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--border);
+    font-size: 14px; color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Islamic Trivia</div>
+    <h1>Hesabınızı Silme</h1>
+  </header>
+
+  <p>Hesabınızı ve ona bağlı tüm verileri dilediğiniz zaman silebilirsiniz.
+     İki yol var: uygulama içinden (anında) veya e-posta ile.</p>
+
+  <h2>Uygulama içinden silme</h2>
+  <div class="card">
+    <ol>
+      <li>Islamic Trivia'yı açın ve hesabınıza giriş yapın.</li>
+      <li><strong>Ayarlar</strong> sekmesine gidin.</li>
+      <li>Sayfanın altındaki <strong>Hesabı Sil</strong> seçeneğine dokunun.</li>
+      <li>Onay penceresindeki uyarıyı okuyup silmeyi onaylayın.</li>
+    </ol>
+  </div>
+
+  <h2>Uygulamaya erişemiyorsanız</h2>
+  <p>Telefonunuzu değiştirdiyseniz veya uygulamayı kaldırdıysanız, hesabınızın
+     e-posta adresinden <a href="mailto:islamstrivia@gmail.com?subject=Hesap%20silme%20talebi">islamstrivia@gmail.com</a>
+     adresine <strong>“hesap silme talebi”</strong> konulu bir e-posta gönderin.
+     Gönderen adresin hesapla eşleştiğini doğruladıktan sonra talebi en geç
+     <strong>30 gün</strong> içinde yerine getiriyoruz.</p>
+
+  <h2>Silinen veriler</h2>
+  <ul>
+    <li>Hesap kaydı ve giriş bilgileri (e-posta, Apple/Google bağlantısı)</li>
+    <li>Quiz istatistikleri, seri (streak), rozetler, coin ve can</li>
+    <li>Öğrenim modülü ilerlemesi ve adaptif öğrenme profili</li>
+    <li>Beğenilen ayetler, dinleme listeleri, Kur'an ve hadis yer imleri</li>
+    <li>Eklediğiniz özel virdler</li>
+    <li>Düello geçmişi, arkadaş listesi ve bekleyen davetler</li>
+    <li>Herkese açık profiliniz (kullanıcı adı, avatar)</li>
+  </ul>
+
+  <div class="warn">
+    Silme işlemi <strong>geri alınamaz</strong>. Aynı e-posta adresiyle yeniden
+    kayıt olabilirsiniz, ancak eski verileriniz geri getirilemez.
+  </div>
+
+  <h2>Saklanabilecek veriler</h2>
+  <ul>
+    <li><strong>Çökme ve tanılama kayıtları:</strong> kişisel bilgi içermeyen,
+        uygulamanın kararlılığını ölçen teknik kayıtlar 90 güne kadar saklanabilir.</li>
+    <li><strong>Yasal yükümlülük:</strong> mevzuatın saklamayı zorunlu kıldığı bir
+        kayıt varsa yalnız o kayıt, yalnız zorunlu olduğu süre boyunca tutulur.</li>
+  </ul>
+
+  <footer>
+    Gizlilik politikamızın tamamı:
+    <a href="https://kaganmertyilmaz.github.io/islamic_trivia_legal/privacy.html">Gizlilik Politikası</a><br>
+    İletişim: <a href="mailto:islamstrivia@gmail.com">islamstrivia@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
